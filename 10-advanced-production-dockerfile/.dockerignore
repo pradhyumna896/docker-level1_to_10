@@ -1,0 +1,14 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Ignore environment secrets and local config
+.env
+.env.*
+
+# Ignore version control and documentation
+.git/
+.gitignore
+README.md
